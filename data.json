@@ -214,7 +214,7 @@
     {
       "id": "1792551151528",
       "title": "128",
-      "desc": "10月13日入消防proposal 給fsd",
+      "desc": "10月13日入消防proposal 給fsd\n11月30日入消防proposal 給fsd",
       "projectId": "inbox",
       "status": "progress",
       "priority": "low",
@@ -887,5 +887,5 @@
       "due": "2026-11-23"
     }
   ],
-  "currentProject": "p_1793164147504"
+  "currentProject": "inbox"
 }
