@@ -761,15 +761,6 @@
       "due": "2026-11-05"
     },
     {
-      "id": "1793868309054",
-      "title": "何生dd84",
-      "desc": "PD and TD comment",
-      "projectId": "p_1792036367628",
-      "status": "progress",
-      "priority": "high",
-      "due": ""
-    },
-    {
       "id": "1793868328519",
       "title": "mkt 72",
       "desc": "TD comment",
@@ -932,5 +923,5 @@
       "due": ""
     }
   ],
-  "currentProject": "work"
+  "currentProject": "p_1792036367628"
 }
