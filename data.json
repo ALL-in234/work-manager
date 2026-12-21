@@ -243,8 +243,8 @@
       "title": "dd 80 lot 70",
       "desc": "德州新倉庫申請",
       "projectId": "work",
-      "status": "todo",
-      "priority": "low",
+      "status": "progress",
+      "priority": "high",
       "due": ""
     },
     {
